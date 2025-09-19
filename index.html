@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>ワードカウント・トラッカー</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>ワードカウント</h1>
+    <div class="goal-section">
+      <label for="goal">目標:</label>
+      <input type="number" id="goal" />
+      <button onclick="setGoal()">目標を設定</button>
+    </div>
+    <div class="counter">
+      <p id="wordCount">0語</p>
+      <button onclick="addWords(100)">+100語</button>
+      <button onclick="resetCount()">リセット</button>
+    </div>
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
